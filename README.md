@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hola, soy Carlos 👋
 
-<!--
-**Navarro723/Navarro723** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de **Ciberseguridad** apasionado por redes, pentesting y laboratorios prácticos.
 
-Here are some ideas to get you started:
+### Actualmente
+- Aprendiendo y practicando con **Cisco Packet Tracer**, Nmap, análisis de vulnerabilidades y reportes de incidentes.
+- Realizando laboratorios de DMZ, ACLs y NAT.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tecnologías / Herramientas
+`Redes` `Cisco Packet Tracer` `Nmap` `Pentesting` `Linux` `Git` `Markdown`
+
+### Proyectos destacados
+- **[dmz-lab](https://github.com/Navarro723/dmz-lab)** → Laboratorio de zona desmilitarizada (DMZ) con NAT y ACLs en Packet Tracer.
+
+### Contacto
+- Email: cnavarro152@gmail.com
